@@ -1,0 +1,4 @@
+node_modules/
+*.log
+.flagscope-baseline.json
+.DS_Store

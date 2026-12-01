@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FlagScope — feature-flag debt auditor</title>
+  <link rel="stylesheet" href="styles.css?XTransformPort=__XT_PORT__" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span class="brand-name">FlagScope</span>
+      <span class="badge" id="version-badge">v0.2.0</span>
+    </div>
+    <nav class="tabs" id="tabs" role="tablist" aria-label="FlagScope tabs">
+      <button class="tab active" data-tab="matrix" role="tab" type="button">Matrix</button>
+      <button class="tab" data-tab="findings" role="tab" type="button">Findings</button>
+      <button class="tab" data-tab="cleanup" role="tab" type="button">Cleanup</button>
+      <button class="tab" data-tab="codegen" role="tab" type="button">Codegen</button>
+      <button class="tab" data-tab="docs" role="tab" type="button">Docs</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div id="error-banner" class="error-banner hidden">⚠ API unreachable — is the FlagScope server running?</div>
+    <section id="pane-matrix" class="pane" role="tabpanel"></section>
+    <section id="pane-findings" class="pane hidden" role="tabpanel"></section>
+    <section id="pane-cleanup" class="pane hidden" role="tabpanel"></section>
+    <section id="pane-codegen" class="pane hidden" role="tabpanel"></section>
+    <section id="pane-docs" class="pane hidden" role="tabpanel"></section>
+  </main>
+
+  <footer class="site-footer">FlagScope v0.2.0 · MIT · Built by Anik Paul · CLI ⇄ UI parity</footer>
+
+  <script>window.XT_PORT = __XT_PORT__;</script>
+  <script src="app.js?XTransformPort=__XT_PORT__"></script>
+</body>
+</html>

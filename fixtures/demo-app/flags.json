@@ -1,0 +1,24 @@
+{
+  "instant-search": {
+    "description": "Debounced instant search in the header",
+    "owner": "search-squad",
+    "expiresAt": "2026-03-31",
+    "default": false
+  },
+  "search-v2-ranking": {
+    "description": "Learning-to-rank search ordering experiment",
+    "owner": "search-squad",
+    "expiresAt": "2025-11-30",
+    "default": false
+  },
+  "beta-dashboard": {
+    "description": "Opt-in beta analytics dashboard",
+    "default": true
+  },
+  "new-queue": {
+    "description": "Background job queue v2 (read from ENABLE_NEW_QUEUE)",
+    "owner": "platform",
+    "expiresAt": "2026-06-30",
+    "default": false
+  }
+}

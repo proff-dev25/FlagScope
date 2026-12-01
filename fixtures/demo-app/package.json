@@ -1,0 +1,6 @@
+{
+  "name": "flagscope-demo-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deliberately flag-debt-ridden demo repo for FlagScope's golden scan (6 findings)."
+}

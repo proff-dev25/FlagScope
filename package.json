@@ -1,0 +1,29 @@
+{
+  "name": "flagscope",
+  "version": "0.2.0",
+  "description": "The feature-flag debt auditor — ghost/stale/unowned/nested/zombie/drift findings, a lifecycle matrix, CI gate, and typed flags codegen.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "flagscope": "bin/flagscope.mjs"
+  },
+  "scripts": {
+    "cli": "tsx src/cli/index.ts",
+    "dev": "tsx watch src/server/index.ts",
+    "demo": "tsx src/cli/index.ts demo",
+    "typecheck": "bunx tsc --noEmit"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
